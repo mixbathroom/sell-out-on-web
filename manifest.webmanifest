@@ -1,12 +1,12 @@
 {
- "name": "ยอดขาย Beger 4 ห้าง",
- "short_name": "ยอดขาย 4 ห้าง",
+ "name": "Sell Out on Web",
+ "short_name": "Sell Out",
  "lang": "th",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
  "background_color": "#ffffff",
- "theme_color": "#0b7a4b",
+ "theme_color": "#0f3d5e",
  "icons": [
   {
    "src": "icon-192.png",
